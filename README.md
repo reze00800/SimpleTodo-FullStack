@@ -1,16 +1,84 @@
-# React + Vite
+# SimpleTodo – Full Stack To-Do Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Description
+SimpleTodo is a robust full-stack web application built to manage personal tasks securely.
+The project demonstrates a **decoupled architecture** using a **React.js** frontend and an **ASP.NET Core Web API** backend, featuring secure **JWT Authentication** and **SQL Server** integration.
 
-Currently, two official plugins are available:
+This project was developed as a learning project to understand RESTful API development, secure authentication flows, and frontend-backend integration.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🛠️ Tech Stack
+- **Frontend:** React.js, Vite, Bootstrap, Axios
+- **Backend:** ASP.NET Core Web API, C#
+- **Database:** Microsoft SQL Server (MSSQL)
+- **ORM:** Entity Framework Core (Code First)
+- **Security:** JWT (JSON Web Tokens), BCrypt.Net
+- **Tools:** Visual Studio, VS Code, Swagger UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
+- User Registration and Secure Login
+- JWT-based Authentication & Authorization
+- View list of personal tasks (Protected Route)
+- Add new tasks
+- Delete completed tasks
+- Users can only access their own data
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧩 Project Structure
+
+    SimpleTodo-FullStack
+    │
+    ├── SimpleTodo (Backend)
+    │   ├── Controllers
+    │   │   ├── AuthController.cs
+    │   │   └── TodoController.cs
+    │   │
+    │   ├── Models
+    │   │   ├── User.cs
+    │   │   ├── TodoItem.cs
+    │   │   └── AuthDtos.cs
+    │   │
+    │   └── Data
+    │       └── AppDbContext.cs
+    │
+    └── simple-todo-client (Frontend)
+        ├── src
+        │   ├── Login.jsx
+        │   ├── TodoApp.jsx
+        │   └── App.jsx
+        │
+        └── package.json
+
+---
+
+## ⚙️ How to Run the Project
+1. Clone the repository  
+
+   git clone https://github.com/reze00800/SimpleTodo-FullStack.git
+
+2. **Backend Setup:**
+   * Open the `SimpleTodo` folder in **Visual Studio**.
+   * Update the connection string in `appsettings.json` if needed.
+   * Run the following commands in **Package Manager Console**:
+     
+     Update-Database
+     
+   * Press **F5** to start the API.
+
+3. **Frontend Setup:**
+   * Open the `simple-todo-client` folder in **VS Code**.
+   * Open a terminal and run:
+     
+     npm install
+     npm run dev
+     
+   * Open the localhost link provided in the terminal.
+
+---
+
+## 📌 Note
+This project is created for learning and practice purposes.
