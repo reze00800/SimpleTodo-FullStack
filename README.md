@@ -79,6 +79,3 @@ This project was developed as a learning project to understand RESTful API devel
    * Open the localhost link provided in the terminal.
 
 ---
-
-## 📌 Note
-This project is created for learning and practice purposes.
